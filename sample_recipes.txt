@@ -1,0 +1,130 @@
+# Recipe RAG Agent — Sample Recipe Document
+
+## Classic Pasta Carbonara
+
+**Servings:** 4  
+**Prep Time:** 10 minutes  
+**Cook Time:** 20 minutes
+
+### Ingredients
+- 400g spaghetti
+- 200g pancetta or guanciale, diced
+- 4 large eggs
+- 100g Pecorino Romano cheese, finely grated
+- 100g Parmesan cheese, finely grated
+- 4 cloves garlic, minced
+- Black pepper, freshly ground
+- Salt, to taste
+
+### Instructions
+1. Bring a large pot of salted water to boil. Cook spaghetti until al dente.
+2. While pasta cooks, fry pancetta in a large pan over medium heat until crispy.
+3. Add garlic and cook for 1 minute. Remove from heat.
+4. Whisk together eggs, Pecorino, and Parmesan in a bowl. Season with pepper.
+5. Reserve 1 cup pasta water before draining.
+6. Add hot pasta to pancetta pan. Remove from heat.
+7. Pour egg mixture over pasta, tossing quickly. Add pasta water gradually to create a creamy sauce.
+8. Serve immediately with extra cheese and black pepper.
+
+### Tips
+- Never add cream — authentic carbonara gets its creaminess from eggs and cheese.
+- Work quickly when adding egg mixture to avoid scrambling.
+
+---
+
+## Chocolate Lava Cake
+
+**Servings:** 4  
+**Prep Time:** 15 minutes  
+**Cook Time:** 12 minutes
+
+### Ingredients
+- 170g dark chocolate (70% cocoa), chopped
+- 115g unsalted butter
+- 2 large eggs + 2 yolks
+- 100g powdered sugar
+- 60g all-purpose flour
+- 1 tsp vanilla extract
+- Pinch of salt
+- Butter and cocoa powder (for ramekins)
+
+### Instructions
+1. Preheat oven to 220°C (425°F). Butter and dust 4 ramekins with cocoa.
+2. Melt chocolate and butter together in a double boiler. Let cool slightly.
+3. Whisk eggs, yolks, and sugar until pale. Stir in chocolate mixture.
+4. Fold in flour, vanilla, and salt until just combined.
+5. Pour into prepared ramekins. Can refrigerate up to 24 hours at this point.
+6. Bake for 10-12 minutes — edges firm, centre still jiggly.
+7. Let stand 1 minute, then invert onto plates. Serve immediately.
+
+### Tips
+- Underbaking slightly gives the best molten centre.
+- Dust with powdered sugar and serve with vanilla ice cream.
+
+---
+
+## Classic Tiramisu
+
+**Servings:** 8  
+**Prep Time:** 30 minutes  
+**Chill Time:** 4 hours
+
+### Ingredients
+- 500g mascarpone cheese
+- 4 large eggs, separated
+- 100g caster sugar
+- 300ml strong espresso, cooled
+- 3 tbsp Marsala wine or coffee liqueur
+- 24 ladyfinger biscuits (savoiardi)
+- Cocoa powder, for dusting
+
+### Instructions
+1. Beat egg yolks and sugar until pale and thick (about 5 minutes).
+2. Fold in mascarpone until smooth.
+3. In a separate bowl, whisk egg whites to stiff peaks.
+4. Gently fold egg whites into mascarpone mixture.
+5. Mix cooled espresso with Marsala in a shallow bowl.
+6. Quickly dip ladyfingers in espresso (1-2 seconds each side).
+7. Layer in a 9x13-inch dish: ladyfingers, cream, ladyfingers, cream.
+8. Dust generously with cocoa powder.
+9. Refrigerate at least 4 hours or overnight.
+
+### Tips
+- Do not over-soak the ladyfingers or the dessert becomes soggy.
+- Using high-quality mascarpone makes a significant difference.
+
+---
+
+## Quick 30-Minute Vegetable Stir Fry
+
+**Servings:** 2  
+**Prep Time:** 10 minutes  
+**Cook Time:** 15 minutes
+
+### Ingredients
+- 2 tbsp sesame oil
+- 1 bell pepper, sliced
+- 1 cup broccoli florets
+- 1 carrot, julienned
+- 1 cup snap peas
+- 3 cloves garlic, minced
+- 1 tbsp fresh ginger, grated
+- 3 tbsp soy sauce
+- 1 tbsp oyster sauce (or vegetarian alternative)
+- 1 tsp cornstarch + 2 tbsp water
+- Sesame seeds, to garnish
+- Cooked rice, to serve
+
+### Instructions
+1. Heat sesame oil in wok or large frying pan over high heat.
+2. Add garlic and ginger, stir-fry for 30 seconds.
+3. Add carrots first (hardest vegetable), stir-fry 2 minutes.
+4. Add broccoli and bell pepper, stir-fry 3 minutes.
+5. Add snap peas, cook another 2 minutes.
+6. Mix soy sauce, oyster sauce, cornstarch slurry. Pour over vegetables.
+7. Toss everything together until sauce thickens (1-2 minutes).
+8. Garnish with sesame seeds. Serve over rice.
+
+### Tips
+- Keep everything moving in the wok — stir-frying uses high heat quickly.
+- Prep all vegetables before turning on the heat.
